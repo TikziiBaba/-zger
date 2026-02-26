@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri | Özger</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 10rem 0 4rem;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(37, 99, 235, 0.05), transparent);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="ph-fill ph-activity"></i> Özger
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+                <li><a href="galeri.html" style="color: var(--primary);">Galeri</a></li>
+                <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+            <a href="iletisim.html" class="btn btn-primary">Hemen Başla</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header">
+        <div class="container reveal">
+            <h1>Galeri</h1>
+            <p style="max-width: 600px; margin: 0 auto;">Özger Spor ve Sağlık Merkezi'nin modern atmosferini, uzman
+                kadromuzu ve mutlu üyelerimizi inceleyin.</p>
+        </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <section style="padding-top: 2rem;">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item reveal-scale">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800"
+                        alt="Gym Alanı">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item reveal-scale" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&q=80&w=800"
+                        alt="Pilates Stüdyosu">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item reveal-scale" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=800"
+                        alt="Aerobik ve Esneme">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item reveal-scale" style="transition-delay: 300ms;">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=800"
+                        alt="Fitness Ekipmanları">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item reveal-scale" style="transition-delay: 400ms;">
+                    <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&q=80&w=800"
+                        alt="Kişisel Antrenman">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item reveal-scale" style="transition-delay: 500ms;">
+                    <img src="https://images.unsplash.com/photo-1608667508764-33cf0726b13a?auto=format&fit=crop&q=80&w=800"
+                        alt="Fizyoterapi ve Osteopati">
+                    <div class="gallery-overlay"><i class="ph ph-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-gallery">
+        <div class="container">
+            <div class="cta-content reveal-scale">
+                <h2>Özger'i Keşfetmeye Devam Edin</h2>
+                <p>Hizmetlerimizi detaylı incelemek veya bizimle iletişime geçmek için ana sayfaya dönebilirsiniz.</p>
+                <a href="index.html" class="btn btn-outline">Ana Sayfaya Dön <i class="ph ph-house"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 2;">
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+                        <img src="özger.jpg" alt="Özger Logo" class="logo-img">
+                    </a>
+                    <p style="max-width: 300px; margin-bottom: 1.5rem;">Sivas'ta profesyonel antrenörlük, fizyoterapi ve
+                        osteopati ile sağlıklı bir yaşama adım atın.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hizmetler</h4>
+                    <ul class="footer-links">
+                        <li><a href="hizmetler.html">Fizyoterapi</a></li>
+                        <li><a href="hizmetler.html">Osteopati</a></li>
+                        <li><a href="hizmetler.html">Pilates</a></li>
+                        <li><a href="hizmetler.html">Antrenör</a></li>
+                        <li><a href="hizmetler.html">Gym</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <ul class="footer-links">
+                        <li style="display: flex; gap: 0.5rem; color: var(--text-muted);"><i class="ph-fill ph-map-pin"
+                                style="font-size: 1.25rem;"></i> Sivas, Merkez</li>
+                        <li style="display: flex; gap: 0.5rem; color: var(--text-muted);"><i class="ph-fill ph-phone"
+                                style="font-size: 1.25rem;"></i> +90 555 123 45 67</li>
+                        <li style="display: flex; gap: 0.5rem; color: var(--text-muted);"><i class="ph-fill ph-envelope"
+                                style="font-size: 1.25rem;"></i> info@ozgerspor.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Özger Sağlık ve Spor Merkezi. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
